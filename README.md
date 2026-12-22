@@ -2,6 +2,13 @@
 
 Refatoração em Python, orientada a objetos, do antigo código em C do experimento de controle de temperatura de um chuveiro (Laboratório de Controle II, Engenharia de Controle e Automação, Escola de Engenharia da UFMG). A refatoração corrigiu bugs, melhorou a legibilidade, acrescentou funcionalidades e dividiu o código monolítico em classes.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/shower-dark.svg">
+  <img src="docs/images/shower-light.svg" width="560" alt="Temperatura que sobe, passa do alvo e estabiliza nele">
+</picture>
+
+A temperatura passa do alvo, oscila e estabiliza. Curva ilustrativa.
+
 **Pedro Ivo Vasconcelos — Engenharia de Controle e Automação — Escola de Engenharia UFMG**
 
 <p align='center'>
